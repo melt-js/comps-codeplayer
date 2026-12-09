@@ -1,0 +1,1 @@
+import{exposeLib as o}from"hel-lib-proxy";const t="comps-codeplayer",e=o(t),a=e.CodePlayer,d=e.mountCodePlayer,l=e.openCodePlayerWindow,n=e.getTemplate,r=e.toCodePlayerHome;export{a as CodePlayer,e as default,n as getTemplate,d as mountCodePlayer,l as openCodePlayerWindow,r as toCodePlayerHome};

@@ -1,0 +1,94 @@
+{
+  "app": {
+    "name": "comps-codeplayer",
+    "app_group_name": "comps-codeplayer",
+    "git_repo_url": "",
+    "online_version": "2026.12.9-1",
+    "build_version": "2026.12.9-1",
+    "platform": "unpkg",
+    "create_at": "2026-12-09T09:32:12.345Z"
+  },
+  "version": {
+    "plugin_ver": "5.4.3",
+    "extract_mode": "build",
+    "sub_app_name": "comps-codeplayer",
+    "sub_app_version": "comps-codeplayer@2026.12.9-1",
+    "version_tag": "2026.12.9-1",
+    "src_map": {
+      "webDirPath": "https://melt-js.github.io/comps-codeplayer/hel_dist",
+      "htmlIndexSrc": "https://melt-js.github.io/comps-codeplayer/hel_dist/index.html",
+      "extractMode": "all",
+      "iframeSrc": "",
+      "chunkCssSrcList": [],
+      "chunkJsSrcList": [
+        "https://melt-js.github.io/comps-codeplayer/hel_dist/assets/index-BpHLQUQx.js",
+        "https://melt-js.github.io/comps-codeplayer/hel_dist/assets/preload-helper-v2OCBrg1.js",
+        "https://melt-js.github.io/comps-codeplayer/hel_dist/assets/shared-runtime-DlAUqK2U.js",
+        "https://melt-js.github.io/comps-codeplayer/hel_dist/assets/vendor-CPfH0_b2.js",
+        "https://melt-js.github.io/comps-codeplayer/hel_dist/assets/vue.worker-FSaaSl_7.js"
+      ],
+      "staticCssSrcList": [],
+      "staticJsSrcList": [],
+      "relativeCssSrcList": [],
+      "relativeJsSrcList": [],
+      "headAssetList": [
+        {
+          "tag": "link",
+          "append": false,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-codeplayer/hel_dist/favicon.ico",
+            "rel": "icon",
+            "type": "image/x-icon"
+          }
+        },
+        {
+          "tag": "script",
+          "append": true,
+          "attrs": {
+            "src": "https://melt-js.github.io/comps-codeplayer/hel_dist/assets/index-BpHLQUQx.js",
+            "type": "module",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-codeplayer/hel_dist/assets/preload-helper-v2OCBrg1.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-codeplayer/hel_dist/assets/vendor-CPfH0_b2.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        },
+        {
+          "tag": "link",
+          "append": true,
+          "attrs": {
+            "href": "https://melt-js.github.io/comps-codeplayer/hel_dist/assets/shared-runtime-DlAUqK2U.js",
+            "rel": "modulepreload",
+            "crossorigin": ""
+          }
+        }
+      ],
+      "bodyAssetList": [],
+      "otherSrcList": [
+        "https://melt-js.github.io/comps-codeplayer/hel_dist/assets/less-Z0LX11U8.svg",
+        "https://melt-js.github.io/comps-codeplayer/hel_dist/assets/onigasm-kQxuTr47.wasm",
+        "https://melt-js.github.io/comps-codeplayer/hel_dist/index.html"
+      ],
+      "srvModSrcList": [],
+      "srvModSrcIndex": ""
+    },
+    "html_content": "<!doctype html>\n<!-- hel-standalone：给调试页样式做作用域，避免 hel_dist 把页面级样式注入宿主 -->\n<html lang=\"en\" class=\"hel-standalone\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"/favicon.ico\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>comps-codeplayer</title>\n    <script type=\"module\" crossorigin src=\"https://melt-js.github.io/comps-codeplayer/hel_dist/assets/index-BpHLQUQx.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-codeplayer/hel_dist/assets/preload-helper-v2OCBrg1.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-codeplayer/hel_dist/assets/vendor-CPfH0_b2.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"https://melt-js.github.io/comps-codeplayer/hel_dist/assets/shared-runtime-DlAUqK2U.js\">\n    </head>\n  <body>\n    <div id=\"app\"></div>\n  </body>\n</html>\n",
+    "create_at": "2026-12-09T09:32:12.345Z",
+    "desc": "this version meta is created by hel-dev-utils@5.4.3"
+  }
+}
